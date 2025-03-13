@@ -41,9 +41,7 @@ The work performed included connecting the ultrasonic sensor to the RedBoard, pr
 
 1.) Arduino IDE
 
-***
-## Test Procedure and Results
-***
+
 ***
 ## Test Procedures and Results
 ***
@@ -59,7 +57,33 @@ The work performed included connecting the ultrasonic sensor to the RedBoard, pr
 2. **Code:**  
    - Programmed the Red Board to read distance measurements from the ultrasonic sensor and send the values in the serial port.  
    - Used the provided ruler to test the accuracy and resolution of the sensor.  
+Below is our code for the Ultrasonic Sensor:
+'''cpp
 
+
+const int trigPin = 11;  
+const int echoPin = 12;
+
+
+float duration, distance;
+void setup() {  
+  pinMode(trigPin, OUTPUT);  
+  pinMode(echoPin, INPUT);  
+  Serial.begin(9600);  
+}  
+void loop() {  
+  digitalWrite(trigPin, LOW);  
+  delayMicroseconds(2);  
+  digitalWrite(trigPin, HIGH);  
+  delayMicroseconds(10);  
+  digitalWrite(trigPin, LOW);
+duration = pulseIn(echoPin, HIGH);
+distance = (duration*.0343)/2;
+Serial.print("Distance: ");  
+  Serial.println(distance);  
+  delay(100);  
+}  
+'''
 3. **Testing:**  
    - Placed an object at known distances on a ruler and compared to the sensor's output.  
    - Moved the object forward and backward in small increments (about 1 mm) to qualitatively assess the sensor's precision.  
