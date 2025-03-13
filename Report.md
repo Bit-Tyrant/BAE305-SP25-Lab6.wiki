@@ -59,7 +59,7 @@ The work performed included connecting the ultrasonic sensor to the RedBoard, pr
    - Used the provided ruler to test the accuracy and resolution of the sensor.  
 Below is our code for the Ultrasonic Sensor:
 
-'''cpp
+```cpp
 const int trigPin = 6;  
 const int echoPin = 7;
 
@@ -86,7 +86,7 @@ const int BIN2 = 9; //control pin 2 on the motor driver for the left motor
 const int BIN1 = 8; //control pin 1 on the motor driver for the left motor
 
 
-'''
+```
 
 3. **Testing:**  
    - Placed an object at known distances on a ruler and compared to the sensor's output.  
