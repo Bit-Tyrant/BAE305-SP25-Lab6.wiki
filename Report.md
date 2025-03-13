@@ -290,16 +290,19 @@ void leftMotor(int motorSpeed)                        //function for driving the
 ***
 
 What is the resolution of this sensing system? 
+
 -Values up to the resolution of hundredths of a centimeter(2 decimal points) are displayed. 
 
 ***
 
 Try to move your obstacle by a millimeter and determine qualitatively how precise it is. 
+
 -A stable object can be fairly accurately measured at a particular distance, approximately within one millimeter. However, when the object is moved away, and then back to its original distance, the reading is not exactly the same. We noticed the variance was probably about a millimeter in either direction, so it's as imprecise as it could be within the bounds of its accuracy.
 
 ***
 
 What is the minimum speed number for the motors to move forward? 
+
 -23
 
 
